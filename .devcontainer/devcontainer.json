@@ -1,0 +1,11 @@
+{
+  "name": "Photo Sharing | Node 22 + MongoDB 7",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:1-22-bookworm",
+  "postCreateCommand": "npm ci --include=dev",
+  "forwardPorts": [3000],
+  "portsAttributes": {
+    "3000": { "label": "Photo Sharing", "onAutoForward": "openBrowser" }
+  },
+  "otherPortsAttributes": { "onAutoForward": "ignore" },
+  "remoteUser": "node"
+}

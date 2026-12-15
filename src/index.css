@@ -1,0 +1,13 @@
+body {
+  margin: 0;
+}
+* {
+  box-sizing: border-box;
+}
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+:focus-visible {
+  outline: 3px solid #ba8741;
+  outline-offset: 3px;
+}

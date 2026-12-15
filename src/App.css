@@ -1,0 +1,257 @@
+.top-toolbar {
+  min-height: 88px !important;
+  max-width: 1440px;
+  width: 100%;
+  margin: auto;
+  gap: 24px;
+}
+.top-context {
+  text-align: right;
+}
+.app-layout {
+  max-width: 1380px;
+  margin: 40px auto;
+  padding: 0 28px;
+  display: grid;
+  grid-template-columns: 310px minmax(0, 1fr);
+  gap: 40px;
+  align-items: start;
+}
+.sidebar {
+  padding: 22px 0 12px;
+  position: sticky;
+  top: 116px;
+  border: 1px solid #e1e6df;
+}
+.eyebrow.MuiTypography-root {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+  color: #6c7f75;
+  margin-bottom: 12px;
+}
+.sidebar > .eyebrow {
+  padding: 0 16px;
+}
+.main-content {
+  min-width: 0;
+}
+.people-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+.person-card {
+  padding: 28px;
+  border: 1px solid #e1e6df;
+  text-decoration: none;
+  color: inherit;
+  transition:
+    transform 0.15s,
+    border-color 0.15s;
+}
+.person-card:hover {
+  border-color: #235c50;
+  transform: translateY(-3px);
+}
+.person-card span {
+  float: right;
+  color: #235c50;
+}
+.profile-card {
+  overflow: hidden;
+  border: 1px solid #e1e6df;
+}
+.profile-banner {
+  height: 150px;
+  background: linear-gradient(110deg, #c7d9cb, #e8e9d9);
+}
+.profile-meta {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+.photos-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 28px;
+}
+.photo-card {
+  border: 1px solid #e1e6df;
+  scroll-margin-top: 110px;
+}
+.photo-image {
+  background: #e8ece6;
+  text-align: center;
+}
+.photo-image img {
+  display: block;
+  max-width: 100%;
+  width: 100%;
+  max-height: 540px;
+  object-fit: contain;
+  margin: auto;
+}
+.comment {
+  display: flex;
+  gap: 12px;
+}
+.stepper {
+  background: #e7eee6;
+  border-radius: 12px;
+  padding: 10px;
+  margin-bottom: 22px;
+}
+@media (max-width: 850px) {
+  .app-layout {
+    grid-template-columns: 300px minmax(0, 1fr);
+    gap: 20px;
+    padding: 0 18px;
+  }
+  .people-grid {
+    grid-template-columns: 1fr;
+  }
+  .photos-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+@media (max-width: 600px) {
+  .top-toolbar {
+    flex-direction: column;
+    align-items: flex-start !important;
+    gap: 8px;
+    padding-top: 14px;
+    padding-bottom: 10px;
+  }
+  .top-context {
+    text-align: left;
+  }
+  .app-layout {
+    display: block;
+    margin-top: 20px;
+  }
+  .sidebar {
+    position: static;
+    margin-bottom: 28px;
+  }
+  .sidebar .MuiList-root {
+    display: flex;
+    overflow-x: auto;
+  }
+  .sidebar .MuiListItemButton-root {
+    min-width: 210px;
+  }
+  .photo-card {
+    scroll-margin-top: 165px;
+  }
+  .profile-meta {
+    grid-template-columns: 1fr;
+  }
+}
+
+.sidebar .MuiListItem-root {
+  gap: 4px;
+}
+@media (max-width: 600px) {
+  .sidebar .MuiListItem-root {
+    min-width: 290px;
+  }
+}
+.guest-header,
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.guest-header {
+  background: #183f38;
+  color: white;
+  justify-content: space-between;
+  padding: 22px 5vw;
+}
+.welcome {
+  padding: 6vh 4vw;
+  display: grid;
+  place-items: center;
+  min-height: calc(100vh - 80px);
+}
+.auth-card {
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  max-width: 940px;
+  width: 100%;
+  overflow: hidden;
+  border: 1px solid #dee6dd;
+}
+.cover {
+  background: #dbe8db;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  color: white;
+}
+.cover svg {
+  display: block;
+  width: 100%;
+  margin-bottom: -1px;
+}
+.cover div {
+  background: #183f38;
+  padding: 12px 10% 38px;
+}
+.cover small {
+  letter-spacing: 0.2em;
+  color: #c6e9b7;
+}
+.cover h1 {
+  font-size: clamp(32px, 4vw, 54px);
+  letter-spacing: -0.05em;
+  margin: 8px 0;
+  line-height: 1.15;
+}
+.cover p {
+  margin: 12px 0 0;
+  max-width: 280px;
+}
+.details-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+.details-grid > :last-child {
+  grid-column: 1/-1;
+}
+.top-toolbar {
+  flex-wrap: wrap;
+  row-gap: 6px;
+  padding-block: 10px;
+}
+.actions {
+  gap: 6px;
+}
+@media (max-width: 760px) {
+  .auth-card {
+    grid-template-columns: 1fr;
+  }
+  .cover svg,
+  .cover p {
+    display: none;
+  }
+  .cover div {
+    padding: 20px 24px;
+  }
+  .welcome {
+    padding: 20px 4vw;
+    min-height: auto;
+  }
+  .top-toolbar {
+    position: static;
+  }
+  .photo-card {
+    scroll-margin-top: 230px;
+  }
+}
